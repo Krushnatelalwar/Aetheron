@@ -1,0 +1,20 @@
+{
+  "@@locale": "en",
+  "home": "Home",
+  "smartMap": "Smart Map",
+  "sensors": "Sensors",
+  "aiAssistant": "AI Assistant",
+  "profile": "Profile",
+  "reportIssue": "Report Issue",
+  "jalPoints": "JalPoints",
+  "ecoPoints": "EcoPoints",
+  "wardInequalityScore": "Ward Inequality Score",
+  "pressureStatus": "Pressure Status",
+  "municipalityUpdates": "Municipality Updates",
+  "quickActions": "Quick Actions",
+  "leak": "Leak / Burst",
+  "illegalConnection": "Illegal Connection",
+  "lowPressure": "Low Pressure",
+  "waterTheft": "Water Theft",
+  "issueWarning": "Note: False reports will result in EcoPoint penalties. Verified reports earn rewards."
+}

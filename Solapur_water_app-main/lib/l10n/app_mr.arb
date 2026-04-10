@@ -1,0 +1,20 @@
+{
+  "@@locale": "mr",
+  "home": "मुख्य",
+  "smartMap": "स्मार्ट नकाशा",
+  "sensors": "सेन्सर्स",
+  "aiAssistant": "AI सहाय्यक",
+  "profile": "प्रोफाईल",
+  "reportIssue": "समस्या कळवा",
+  "jalPoints": "जलपॉइंट्स",
+  "ecoPoints": "इकोपॉइंट्स",
+  "wardInequalityScore": "वॉर्ड असमानता स्कोअर",
+  "pressureStatus": "दाब स्थिती",
+  "municipalityUpdates": "नगरपालिका अपडेट्स",
+  "quickActions": "त्वरीत कृती",
+  "leak": "गळती / पाइप फुटणे",
+  "illegalConnection": "बेकायदेशीर कनेक्शन",
+  "lowPressure": "कमी दाब",
+  "waterTheft": "पाण्याची चोरी",
+  "issueWarning": "टीप: चुकीच्या रिपोर्टमुळे इकोपॉइंट दंड आकारला जाईल. प्रमाणित रिपोर्टसाठी बक्षीस मिळेल."
+}
